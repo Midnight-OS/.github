@@ -88,6 +88,12 @@ pnpm dev
 
 ## Architecture Overview
 
+### System Architecture
+![MidnightOS System Architecture](https://github.com/Midnight-OS/MidnightOS/blob/main/docs/images/midnightos-system-architecture.png)
+
+### API Architecture
+![MidnightOS API Architecture](https://github.com/Midnight-OS/MidnightOS/blob/main/docs/images/midnightos-api-architecture.png)
+
 ```mermaid
 graph TB
     Frontend[Frontend - Port 3003]
